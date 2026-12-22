@@ -22,7 +22,7 @@ header {
 
 #treeImage {
     display: block;
-    width: 300px;
+    width: 60vw;
     max-width: 80vw;
     height: auto;
     background: transparent;
@@ -41,7 +41,9 @@ header {
 
 .gift {
     position: absolute;
-    width: random(5%, 20%);
+    width: random(50px, 1000px);
+    height: auto;
+    background: transparent;
     transform: translate(-50%, -50%);
 }
 
@@ -51,4 +53,59 @@ header {
 
 #tree.placing .gift {
     pointer-events: none;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: aquamarine;
+    border: 2px solid navy;
+    border-radius: 10px;
+    font-family: cursive;
+    padding: 8px;
+
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 80px;
+    height: 80px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background: #e5f3e9;
+}
+
+#button {
+    background: white;
+    color: navy;
+    border: 2px navy;
+    border-radius: 20px;
+}
+
+#readBox {
+    background: white;
+    color: navy;
+    border: 2px solid navy;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+#readMessage {
+    background: white;
+    color: navy;
+    border: 2px solid navy;
+    border-radius: 10px;
+    padding: 10px;
 }
